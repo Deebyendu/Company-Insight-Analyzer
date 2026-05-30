@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+streamlit
+requests
+beautifulsoup4
+lxml
+python-dotenv
+pydantic
+
+# Optional enhancements
+langchain-groq
+playwright
